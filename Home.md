@@ -3,7 +3,7 @@ Launch **FrameLauncher.java** or the **jar-file** of our _release candidates_.
 
 ![Example Usage]( http://i.imgur.com/QeyolGb.jpg)
 
-The program will now try to assign to the given event by posting your text with your account on the given site.
+The program tries to assign to the given event by posting your text with your account on the given site.
 
 In the above example it will first open a new window from the selected browser. Then it visits the given web site and tries to login. If this was successful it checks if posting is possible. If not, it will refresh and check again until it is possible or the __Stop-Button__ is pressed. As soon as posting is possible, it will post the given text and close the window.
 
