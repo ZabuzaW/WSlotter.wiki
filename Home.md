@@ -10,7 +10,7 @@ In the above example it will first open a new window from the selected browser. 
 # Settings
 For some browser it is necessary to set a driver executable (because it is not supported by default). It may also be possible that you wish to use a different driver than the default.<br/>
 In any case, you can set the driver executable to use for a given browser in the settings menu.<br/>
-Inside our __lib\driver\__ folder you can already find some driver for different browser.
+Inside our __\lib\driver\__ folder you can already find some driver for different browser.
 
 From the settings menu it is also possible to select the browser binary to use. This is necessary if you have installed the browser in an other directory than the default.
 
